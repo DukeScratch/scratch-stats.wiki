@@ -5,3 +5,4 @@ Fill in this form and comment it to the studio:
 3. Why do you want to become verified?
 4. What are you good at?
 5. What does this say?
+![alt]https://u.cubeupload.com/Duke_Scratch56/Copilot2026052217025.png(url)
