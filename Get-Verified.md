@@ -1,5 +1,4 @@
-To get verified
-Go on https://scratch.mit.edu/studios/51671476/comments
+To get verified                                                                                                                                           Go on https://scratch.mit.edu/studios/51671476/comments
 Fill in this form and comment it to the studio:
 1. Username
 2. How long have you been on scratch?
